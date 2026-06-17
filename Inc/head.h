@@ -4,6 +4,12 @@
 #include <vector>
 #include <string> 
 #include <cmath>
-//#include "window.h"
+
+#ifdef _WIN32
+    #include <conio.h>
+#else
+    #include <termios.h>
+    #include <unistd.h>
+#endif
 using namespace std;
 #define ll long long  

@@ -1,12 +1,11 @@
 #include "head.h"
-#include "window.h"
 #include "common_parmeters.h"
 #include "interface.h"
 
 signed main(void){
     
     while(1){
-        int key = _getch();
+        int key = my_getch();
         switch (key){
             case 27 ://Esc
                 clear();
