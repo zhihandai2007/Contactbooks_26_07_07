@@ -23,6 +23,11 @@ void add_menu_input(std::string &str,int add_menu_num);
 void add_menu_list();
 void add_menu_move();
 
+//mid_menu
+void mid_menu(int menu_id);
+void mid_menu_list();
+void mid_menu_control();
+void mid_menu_enter(int menu_id);
 
 //end_menu
 void thank_you_fancy();

@@ -4,14 +4,14 @@
 class Person{
     public:
         string name;
+        string phone;
+        string note;
         string gender;
         string id;
-        string phone;
         string type;
         string year;
         string month;
         string day;
-        string note;
         Person(){
 
         }
@@ -20,7 +20,15 @@ class Person{
 
         }
 
-        void add_person();
+        void add_person(
+            string name,
+            string gender,
+            string id,
+            string phone,
+            string type,
+            string year,
+            string birthday
+        );
 
         void show_person();
 

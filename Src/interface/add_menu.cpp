@@ -85,7 +85,7 @@ void add_menu_enter(){
             add_menu_input(birthday,7);
             break;
         case 9:
-            
+            save_person();
             break;
     }
 }
@@ -163,3 +163,12 @@ void add_menu_move(){
     gotoxy(8,2+add_menu_num);
     //cout << "(请输入)";
 }
+
+void save_person(){
+    Person people;
+    people.add_person(name,gender,id,phone,type,note,birthday);
+    book.list_push(people);
+    mid_menu(1);
+}
+
+

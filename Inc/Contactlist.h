@@ -5,7 +5,7 @@
 class Contactlist{
     private: 
         vector <Person> list;
-    protected:
+    public:
         Contactlist(){
 
         }
@@ -15,6 +15,8 @@ class Contactlist{
         }
 
         void add_person();
+
+        void list_push(Person people);
 
         void show_all_person();
 
