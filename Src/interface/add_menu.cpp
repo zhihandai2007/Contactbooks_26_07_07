@@ -1,0 +1,165 @@
+#include "head.h"
+#include "interface.h"
+
+//add_menu_1();
+int add_menu_num = 1;
+int add_menu_choices_num = 9;
+int add_menu_prenum = 1;
+int key_menu = 1;
+    string name;
+    string gender;
+    string id;
+    string phone;
+    string type;
+    string year;
+    string month;
+    string day;
+    string note;
+    string birthday;
+
+void add_menu(){
+    clear();
+    add_menu_list();
+    add_menu_move();
+    while(1){
+        key_menu = my_getch();
+        switch (key_menu){
+            case 27 ://Esc
+                key_menu = 1;
+                main_menu();
+                return ;
+            case 72 ://↑ 
+                key_menu = 1;
+                add_menu_control(-1);
+                break;
+            case 80 ://↓
+                key_menu = 1;
+                add_menu_control(1);
+                break;
+            case 13 ://Enter
+                key_menu = 1;
+                add_menu_enter();
+                break;
+        }
+    }
+}
+
+
+void add_menu_control(int opera){
+    add_menu_prenum = add_menu_num;
+    add_menu_num += opera;
+    if(add_menu_num == 8){
+        add_menu_num += 1;
+    }
+    if(add_menu_num == 10){
+        add_menu_num = 1;
+    }
+    if(add_menu_num == 0){
+        add_menu_num = add_menu_choices_num;
+    }
+    add_menu_move();
+    return ;
+}
+
+void add_menu_enter(){
+     switch (add_menu_num) {
+        case 1:
+            add_menu_input(name,1);
+            break;
+        case 2:
+            add_menu_input(phone,2);
+            break;
+        case 3:
+            add_menu_input(note,3);
+            break;
+        case 4:
+            add_menu_input(gender,4);
+            break;
+        case 5:
+            add_menu_input(id,5);
+            break;
+        case 6:
+            add_menu_input(type,6);
+            break;
+        case 7:
+            add_menu_input(birthday,7);
+            break;
+        case 9:
+            
+            break;
+    }
+}
+
+void add_menu_input(std::string & str,int add_menu_num){
+    int key;
+    gotoxy(0,2+add_menu_num);
+    cout << "◆";
+    gotoxy(8,2+add_menu_num);
+    while(key = my_getch()){
+        if(key == 13){//保存
+            gotoxy(0,2+add_menu_num);
+            cout << "◼";
+            gotoxy(8,2+add_menu_num);
+            break;
+        }
+        else if(key == 27){
+            gotoxy(11,0);
+            cout << "请按enter保存再移动";
+            gotoxy(8,2+add_menu_num);
+            break;
+        }
+        else if(key == 72){
+            gotoxy(11,0);
+            cout << "请按enter保存再移动";
+            gotoxy(8,2+add_menu_num);
+            break;
+        }
+        else if(key == 80){//Esc
+            gotoxy(0,2+add_menu_num);
+            cout << "◼";
+            gotoxy(8,2+add_menu_num);
+            break;
+        }
+        else if(key == 8){//退格
+            str.pop_back();
+            gotoxy(8,2+add_menu_num);
+            cout << "                                                 ";
+            gotoxy(8,2+add_menu_num);
+            cout << str;
+        }
+        else{
+            str.push_back(key);
+            gotoxy(8,2+add_menu_num);
+            cout << "                                                 ";
+            gotoxy(8,2+add_menu_num);
+            cout << str;
+        }
+    }
+}
+
+void add_menu_list(){
+    clear();
+     cout << R"(
+  ░▒▓ 添加联系人 ▓▒░
+  按⬆和⬇控制，Esc退出
+▢ 姓名：
+▢ 号码：
+▢ 备注：
+▢ 性别：
+▢ 编号：
+▢ 分类：
+▢ 生日：
+========
+▢ 保存!
+
+)";
+}
+
+void add_menu_move(){
+    gotoxy(0,2+add_menu_prenum);
+    cout << "▢";
+    gotoxy(0,2+add_menu_num);
+    cout << "◼";
+    gotoxy(8,2+add_menu_num);
+    //cout << "(请输入)";
+}
