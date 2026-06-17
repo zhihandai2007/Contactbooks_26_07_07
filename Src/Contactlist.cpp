@@ -11,7 +11,7 @@ void add_person(){
     // string tday;
     // string tnote;
     Person man;
-    add_menu_1();
+    //add_menu_1();
     int judge_add_continue = 1;
     while(judge_add_continue){
         int key = my_getch();
