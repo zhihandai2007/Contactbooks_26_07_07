@@ -1,5 +1,9 @@
+//#pragma once
 #include "head.h"
 #include "interface.h"
+#include "Contactlist.h"
+
+Contactlist book;
 
 //add_menu_1();
 int add_menu_num = 1;

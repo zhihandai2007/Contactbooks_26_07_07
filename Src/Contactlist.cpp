@@ -1,5 +1,7 @@
 #include "Contactlist.h"
 
+extern Contactlist book;
+
 void Contactlist::add_person(){
     add_menu();
 }

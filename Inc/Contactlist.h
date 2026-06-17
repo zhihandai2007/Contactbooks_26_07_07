@@ -1,3 +1,4 @@
+#pragma once
 #include "head.h"
 #include "interface.h"
 #include "Person.h"
@@ -24,3 +25,5 @@ class Contactlist{
 
         void birthday_tip();
 };
+
+extern Contactlist book;
