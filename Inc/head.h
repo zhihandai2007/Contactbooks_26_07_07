@@ -2,8 +2,8 @@
 #include <iostream>
 #include <algorithm>
 #include <vector>
-#include <string>
+#include <string> 
 #include <cmath>
 //#include "window.h"
 using namespace std;
-#define ll long long
+#define ll long long  
