@@ -2,16 +2,17 @@
 #include "interface.h"
 
 class Person{
-
-    protected:
+    public:
         string firstname;
         string lastname;
+        string gender;
         string id;
         string phone;
         string type;
-        string birthday;
+        string year;
+        string month;
+        string day;
         string note;
-    public:
         Person(){
 
         }
@@ -20,5 +21,11 @@ class Person{
 
         }
 
+        void add_person();
 
+        void show_person();
+
+        void delete_person();
+
+        void get_person();
 };

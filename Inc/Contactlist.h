@@ -3,22 +3,22 @@
 #include "Person.h"
 
 class Contactlist{
-private: 
-    vector <Person> list;
-protected:
-    Contactlist(){
+    private: 
+        vector <Person> list;
+    protected:
+        Contactlist(){
 
-    }
+        }
 
-    ~Contactlist(){
+        ~Contactlist(){
 
-    }
+        }
 
-    void add_person();
+        void add_person();
 
-    void show_all_person();
+        void show_all_person();
 
-    void search_person();
+        void search_person();
 
-    void birthday_tip();
+        void birthday_tip();
 };

@@ -5,6 +5,7 @@ int my_getch();
 void clear();
 
 //main
+void main_menue();
 void main_menu_1();
 void main_menu_2();
 void main_menu_3();
