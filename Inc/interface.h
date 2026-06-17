@@ -19,7 +19,7 @@ void add_menu();
 void add_menu_control(int opera);
 void add_menu_enter();
 void add_menu_list();
-void add_menu_1();
+void add_menu_move();
 
 
 //end_menu
