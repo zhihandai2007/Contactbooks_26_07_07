@@ -1,3 +1,6 @@
 //共同参数
+#pragma once
 
-int main_pos = 0;
+extern int main_pos;
+extern int main_menu_num;
+extern int main_menu_choices_num;
