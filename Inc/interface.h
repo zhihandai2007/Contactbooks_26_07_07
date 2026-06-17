@@ -1,4 +1,5 @@
 #include "common_parmeters.h"
+#include <string>
 
 //common_control
 void gotoxy(int x,int y);
@@ -18,6 +19,7 @@ void main_menu_4();
 void add_menu();
 void add_menu_control(int opera);
 void add_menu_enter();
+void add_menu_input(std::string &str,int add_menu_num);
 void add_menu_list();
 void add_menu_move();
 
