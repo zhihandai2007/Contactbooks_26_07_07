@@ -14,5 +14,13 @@ void main_menu_2();
 void main_menu_3();
 void main_menu_4();
 
+//add_menu
+void add_menu();
+void add_menu_control(int opera);
+void add_menu_enter();
+void add_menu_list();
+void add_menu_1();
+
+
 //end_menu
 void thank_you_fancy();
