@@ -3,8 +3,7 @@
 
 class Person{
     public:
-        string firstname;
-        string lastname;
+        string name;
         string gender;
         string id;
         string phone;
