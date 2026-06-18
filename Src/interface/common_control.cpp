@@ -11,7 +11,7 @@
     #else
         void gotoxy(int x, int y) {
             std::cout << "\033[" << y << ";" << x << "H";
-        }
+        } 
     #endif
 
 int my_getch() {
@@ -27,6 +27,18 @@ int my_getch() {
     ch = getchar();
     tcsetattr(STDIN_FILENO, TCSANOW, &oldt);
     return ch;
+#endif
+}
+
+void hide_cursor() {
+#ifndef _WIN32
+    std::cout << "\033[?25l";
+#endif
+}
+
+void show_cursor() {
+#ifndef _WIN32
+    std::cout << "\033[?25h";
 #endif
 }
 

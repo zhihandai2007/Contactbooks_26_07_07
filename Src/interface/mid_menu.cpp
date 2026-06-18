@@ -9,7 +9,7 @@ int mid_menu_prenum = 1;
 void mid_menu_list(){
     clear();
      cout << R"(
-░▒是否继续当前操作？▓▒░
+ ░▒是否继续当前操作？▓▒░
     
 ▢ 继续
 ▢ 退出
@@ -19,7 +19,6 @@ void mid_menu_list(){
 void mid_menu(int menu_id){
     int key;
     mid_menu_list();
-    clear();
     while(1){
         key = my_getch();
         switch(key){
