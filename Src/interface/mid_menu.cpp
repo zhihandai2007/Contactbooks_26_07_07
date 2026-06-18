@@ -19,6 +19,7 @@ void mid_menu_list(){
 void mid_menu(int menu_id){
     int key;
     mid_menu_list();
+    clear();
     while(1){
         key = my_getch();
         switch(key){

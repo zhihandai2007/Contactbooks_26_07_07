@@ -71,6 +71,7 @@ void main_menu_enter(){
 void main_menu_1(){
     clear();
      cout << R"(
+     111
     ░▒▓ 主菜单 ▓▒░
   按⬆和⬇控制，Esc退出
 ◼ 显示通讯录
