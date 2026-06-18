@@ -12,6 +12,7 @@ void main_menu(){
         int key = my_getch();
         switch (key){
             case 27 ://Esc
+                thank_you_fancy();
                 return ;
             case 72 ://↑ 
                 main_menu_control(-1);
