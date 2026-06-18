@@ -3,7 +3,7 @@
 #include "interface.h"
 
 int mid_menu_num = 1;
-int mid_menu_choices_num = 9;
+int mid_menu_choices_num = 2;
 int mid_menu_prenum = 1;
 
 void mid_menu_list(){
@@ -48,11 +48,11 @@ void mid_menu_control(int opera){
     if(mid_menu_num == 0){
         mid_menu_num = mid_menu_choices_num;
     }   
-    gotoxy(0,1+mid_menu_prenum);
+    gotoxy(0,2+mid_menu_prenum);
     cout << "▢";
-    gotoxy(0,1+mid_menu_num);
+    gotoxy(0,2+mid_menu_num);
     cout << "◼";
-    gotoxy(8,1+mid_menu_num);
+    gotoxy(8,2+mid_menu_num);
     return ;
 }
 
