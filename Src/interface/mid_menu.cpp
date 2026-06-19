@@ -19,6 +19,8 @@ void mid_menu_list(){
 void mid_menu(int menu_id){
     int key;
     mid_menu_list();
+    gotoxy(0,2+mid_menu_num);
+    cout << "◼";
     while(1){
         key = my_getch();
         switch(key){

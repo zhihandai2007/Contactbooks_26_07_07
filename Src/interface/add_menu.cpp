@@ -53,7 +53,7 @@ void add_menu_control(int opera){
     add_menu_prenum = add_menu_num;
     add_menu_num += opera;
     if(add_menu_num == 8){
-        add_menu_num += 1;
+        add_menu_num += opera;
     }
     if(add_menu_num == 10){
         add_menu_num = 1;

@@ -1,5 +1,5 @@
-#include "head.h"
-#include "interface.h"
+#include "../Inc/head.h"
+#include "../Inc/interface.h"
 
 //main_menu
 int main_menu_num = 1;
