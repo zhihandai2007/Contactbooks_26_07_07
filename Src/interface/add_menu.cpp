@@ -106,22 +106,28 @@ void add_menu_input(std::string & str,int add_menu_num){
             gotoxy(8,2+add_menu_num);
             break;
         }
-        else if(key == 27){
-            gotoxy(11,0);
-            cout << "请按enter保存再移动";
-            gotoxy(8,2+add_menu_num);
+        else if(key == 27){//Esc
+            // gotoxy(11,0);
+            // cout << "请按enter保存再移动";
+            // gotoxy(8,2+add_menu_num);
             break;
         }
-        else if(key == 72){
-            gotoxy(11,0);
-            cout << "请按enter保存再移动";
-            gotoxy(8,2+add_menu_num);
+        else if(key == 72){//up
+            // gotoxy(11,0);
+            // cout << "请按enter保存再移动";
+            // gotoxy(8,2+add_menu_num);
             break;
         }
-        else if(key == 80){//Esc
-            gotoxy(0,2+add_menu_num);
-            cout << "◼";
-            gotoxy(8,2+add_menu_num);
+        else if(key == 75){//left
+            break;
+        }
+        else if(key == 77){//right
+            break;
+        }
+        else if(key == 80){//down
+            // gotoxy(0,2+add_menu_num);
+            // cout << "◼";
+            // gotoxy(8,2+add_menu_num);
             break;
         }
         else if(key == 8){//退格
