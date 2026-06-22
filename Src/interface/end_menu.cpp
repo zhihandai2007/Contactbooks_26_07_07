@@ -12,8 +12,5 @@ void thank_you_fancy() {
  ╰──────────────────────────────╯
 )";
     char temp = my_getch();
-    while(temp != 13 || temp != 27){
-        temp = my_getch();
-    }
     return ;
 }
