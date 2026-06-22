@@ -23,6 +23,16 @@ int key_menu = 1;
 
 void add_menu(){
     clear();
+    name.clear();
+    gender.clear();
+    id.clear();
+    phone.clear();
+    type.clear();
+    year.clear();
+    month.clear();
+    day.clear();
+    note.clear();
+    birthday.clear();
     add_menu_list();
     add_menu_move();
     while(1){

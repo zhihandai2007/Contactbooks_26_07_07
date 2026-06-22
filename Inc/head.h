@@ -4,6 +4,8 @@
 #include <vector>
 #include <string> 
 #include <cmath>
+#include <thread>
+#include <chrono>
 
 #ifdef _WIN32
     #include <conio.h>
