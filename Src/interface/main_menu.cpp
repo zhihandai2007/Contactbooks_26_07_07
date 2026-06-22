@@ -1,5 +1,5 @@
-#include "../Inc/head.h"
-#include "../Inc/interface.h"
+#include "head.h"
+#include "interface.h"
 
 //main_menu
 int main_menu_num = 1;
@@ -7,7 +7,21 @@ int main_menu_choices_num = 4;
 
 void main_menu(){
     clear();
-    main_menu_1();
+    switch(main_menu_num){
+        case 1:
+            main_menu_1();
+            break;
+        case 2:
+            main_menu_2();
+            break;
+        case 3:
+            main_menu_3();
+            break;
+        case 4:
+            main_menu_4();
+            break;
+        
+    }
     while(1){
         int key = my_getch();
         switch (key){
@@ -55,16 +69,16 @@ void main_menu_control(int opera){
 void main_menu_enter(){
     switch(main_menu_num){
         case 1:
-            cout << "wait for coding!\n";
+            show_menu();
             break;
         case 2:
-            cout << "wait for coding!\n";
+            cout << "wait for coding!222\n";
             break;
         case 3:
             add_menu();
             break;
         case 4:
-            cout << "wait for coding!\n";
+            cout << "wait for coding!444\n";
             break;
     }
 }

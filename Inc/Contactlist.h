@@ -19,6 +19,11 @@ class Contactlist{
 
         void list_push(Person people);
 
+        void my_sort_byname();
+        
+
+        int list_lenth();
+
         void show_all_person();
 
         void search_person();
@@ -27,3 +32,6 @@ class Contactlist{
 };
 
 extern Contactlist book;
+
+bool less_by_name(const Person &a, const Person &b);
+bool is_ascii(const string &s);

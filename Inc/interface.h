@@ -31,5 +31,10 @@ void mid_menu_list();
 void mid_menu_control(int opera);
 void mid_menu_enter(int menu_id);
 
+//show_menu
+void show_menu();
+void show_menu_control(int opera);
+void show_menu_list();
+
 //end_menu
 void thank_you_fancy();
