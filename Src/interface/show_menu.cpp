@@ -102,20 +102,20 @@ void show_menu_control(int opera){
     return ;
 }
 
-void show_menu_message(){
-    for(int i = show_menu_num - show_menu_posi + 1;
-        i < show_menu_num - show_menu_posi + 11 && i <= list_lenth;i ++){
+// void show_menu_message(){
+//     for(int i = show_menu_num - show_menu_posi + 1;
+//         i < show_menu_num - show_menu_posi + 11 && i <= list_lenth;i ++){
 
-            gotoxy(4,3+i);
-            book.message(i);
-        }
-    return ;
-}
+//             gotoxy(4,3+i);
+//             book.message(i);
+//         }
+//     return ;
+// }
 
 void show_menu_message(){
-    for(int i = 0;i < 10 && i < list_lenth;i ++){
+    for(int i = 1;i <= 10 && i <= list_lenth;i ++){
         gotoxy(4,3+i);
-        book.message(show_menu_num);
+        book.message(show_menu_num - show_menu_posi + i);
     }
     return ;
 }
