@@ -104,10 +104,18 @@ void show_menu_control(int opera){
 
 void show_menu_message(){
     for(int i = show_menu_num - show_menu_posi + 1;
-        i < show_menu_num - show_menu_posi + 11;i ++){
+        i < show_menu_num - show_menu_posi + 11 && i <= list_lenth;i ++){
 
             gotoxy(4,3+i);
             book.message(i);
         }
+    return ;
+}
+
+void show_menu_message(){
+    for(int i = 0;i < 10 && i < list_lenth;i ++){
+        gotoxy(4,3+i);
+        book.message(show_menu_num);
+    }
     return ;
 }
