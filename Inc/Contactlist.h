@@ -21,10 +21,11 @@ class Contactlist{
 
         void my_sort_byname();
         
-
         int list_lenth();
 
         void show_all_person();
+
+        void message(int i);
 
         void search_person();
 

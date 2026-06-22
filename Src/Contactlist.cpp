@@ -42,6 +42,11 @@ int Contactlist::list_lenth(){
 
 void show_all_person();
 
+void Contactlist::message(int i){
+    cout << list[i-1].name << "   " << list[i-1].phone;
+    return ;
+}
+
 void search_person();
 
 void birthday_tip();
