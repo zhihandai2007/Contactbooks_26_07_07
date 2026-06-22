@@ -15,6 +15,7 @@ void Person::add_person(
     this->phone = phone;
     this->type = type;
     this->note = note;
+    this->birthday = birthday;
     string year = birthday.substr(0,4),month = birthday.substr(5,2),
         day = birthday.substr(8,2);
     this->year = year;

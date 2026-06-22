@@ -27,6 +27,8 @@ class Contactlist{
 
         void message(int i);
 
+        string get_name(int i);
+
         void search_person();
 
         void birthday_tip();

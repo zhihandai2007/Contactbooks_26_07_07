@@ -10,6 +10,7 @@ class Person{
         string gender;
         string id;
         string type;
+        string birthday;
         string year;
         string month;
         string day;

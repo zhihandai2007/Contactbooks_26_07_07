@@ -43,6 +43,7 @@ void show_menu(){
                 show_menu_message();
                 break;
             case 13://Enter
+                person_menu(show_menu_num,2);
                 break;
 
         }
@@ -101,16 +102,6 @@ void show_menu_control(int opera){
     cout << "◼";
     return ;
 }
-
-// void show_menu_message(){
-//     for(int i = show_menu_num - show_menu_posi + 1;
-//         i < show_menu_num - show_menu_posi + 11 && i <= list_lenth;i ++){
-
-//             gotoxy(4,3+i);
-//             book.message(i);
-//         }
-//     return ;
-// }
 
 void show_menu_message(){
     for(int i = 1;i <= 10 && i <= list_lenth;i ++){

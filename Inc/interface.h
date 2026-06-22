@@ -37,5 +37,10 @@ void show_menu_control(int opera);
 void show_menu_list();
 void show_menu_message();
 
+//person_menu
+void person_menu(int who_num,int menu_id);
+void person_menu_list(int who_num);
+void person_menu_control(int opera);
+
 //end_menu
 void thank_you_fancy();

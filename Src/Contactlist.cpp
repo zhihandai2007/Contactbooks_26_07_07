@@ -47,6 +47,10 @@ void Contactlist::message(int i){
     return ;
 }
 
+string Contactlist::get_name(int i){
+    return list[i - 1].name;
+}
+
 void search_person();
 
 void birthday_tip();
