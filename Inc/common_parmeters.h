@@ -1,6 +1,8 @@
 //共同参数
 #pragma once
 #include <string>
+#include <queue>
+#include <iostream>
 //#include "Contactlist.h"
 
 // extern int main_pos;
@@ -20,3 +22,4 @@ extern int search_menu_preposi;
 extern int search_menu_up;
 extern int search_menu_posi;
 extern std::string key_word;
+// extern std::queue<Person> findings;

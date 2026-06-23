@@ -6,6 +6,7 @@
 #include <cmath>
 #include <thread>
 #include <chrono>
+#include <queue>
 
 #ifdef _WIN32
     #include <conio.h>

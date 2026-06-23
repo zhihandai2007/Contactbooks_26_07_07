@@ -144,13 +144,17 @@ void add_menu_input(std::string & str,int add_menu_num){
             continue;
         }
         else if(key == 8){//退格
-        if(!str.empty()){
-            str.pop_back();
-            gotoxy(8,2+add_menu_num);
-            cout << "                                                 ";
-            gotoxy(8,2+add_menu_num);
-            cout << str;
-        }
+            if(!str.empty()){
+                str.pop_back();
+                gotoxy(8,2+add_menu_num);
+                cout << "                                                 ";
+                gotoxy(8,2+add_menu_num);
+                cout << str;
+            }
+            if(str.empty()){
+                gotoxy(8,2+add_menu_num);
+                cout << "   ";
+            }
         }
         else{
             str.push_back(key);
