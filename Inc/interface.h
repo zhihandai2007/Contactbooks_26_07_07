@@ -46,5 +46,10 @@ void person_menu_input(std::string &str,int person_menu_num);
 void person_save_person(int who_num);
 void person_delete_person(int who_num);
 
+//search_menu
+void search_menu();
+void search_menu_list();
+void search_menu_control(int opera);
+
 //end_menu
 void thank_you_fancy();

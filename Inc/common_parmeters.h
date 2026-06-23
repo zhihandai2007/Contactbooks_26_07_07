@@ -1,5 +1,6 @@
 //共同参数
 #pragma once
+#include <string>
 //#include "Contactlist.h"
 
 // extern int main_pos;
@@ -14,3 +15,8 @@ extern int show_menu_preposi;
 extern int show_menu_up;
 extern int show_menu_posi;
 extern int list_lenth;
+extern int search_menu_num;
+extern int search_menu_preposi;
+extern int search_menu_up;
+extern int search_menu_posi;
+extern std::string key_word;

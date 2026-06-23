@@ -72,7 +72,7 @@ void main_menu_enter(){
             show_menu();
             break;
         case 2:
-            cout << "wait for coding!222\n";
+            search_menu();
             break;
         case 3:
             add_menu();
