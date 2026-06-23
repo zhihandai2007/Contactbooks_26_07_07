@@ -13,3 +13,4 @@ extern int show_menu_choices_num;
 extern int show_menu_preposi;
 extern int show_menu_up;
 extern int show_menu_posi;
+extern int list_lenth;

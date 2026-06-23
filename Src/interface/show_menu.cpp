@@ -9,7 +9,7 @@ int show_menu_num = 1;
 int show_menu_preposi = 1;
 int show_menu_up = 1;
 //extern int show_menu_down = 10;
-int list_lenth = 0;
+extern int list_lenth = 0;
 int show_menu_posi = 1;
 
 

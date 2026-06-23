@@ -4,9 +4,8 @@
 #include "Person.h"
 
 class Contactlist{
-    private: 
+    public: 
         vector <Person> list;
-    public:
         Contactlist(){
 
         }
@@ -28,6 +27,12 @@ class Contactlist{
         void message(int i);
 
         string get_name(int i);
+        string get_phone(int i);
+        string get_note(int i);
+        string get_gender(int i);
+        string get_id(int i);
+        string get_type(int i);
+        string get_birthday(int i);
 
         void search_person();
 

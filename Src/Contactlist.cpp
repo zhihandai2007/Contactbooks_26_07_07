@@ -50,6 +50,24 @@ void Contactlist::message(int i){
 string Contactlist::get_name(int i){
     return list[i - 1].name;
 }
+string Contactlist::get_phone(int i){
+    return list[i - 1].phone;
+}
+string Contactlist::get_note(int i){
+    return list[i - 1].note;
+}
+string Contactlist::get_gender(int i){
+    return list[i - 1].gender;
+}
+string Contactlist::get_id(int i){
+    return list[i - 1].id;
+}
+string Contactlist::get_type(int i){
+    return list[i - 1].type;
+}
+string Contactlist::get_birthday(int i){
+    return list[i - 1].birthday;
+}
 
 void search_person();
 

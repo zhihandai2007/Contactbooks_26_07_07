@@ -99,7 +99,7 @@ void add_menu_enter(){
             add_menu_input(birthday,7);
             break;
         case 9:
-            save_person();
+            add_save_person();
             break;
     }
 }
@@ -187,7 +187,7 @@ void add_menu_move(){
     //cout << "(请输入)";
 }
 
-void save_person(){
+void add_save_person(){
     Person people;
     people.add_person(name,gender,id,phone,type,note,birthday);
     book.list_push(people);
