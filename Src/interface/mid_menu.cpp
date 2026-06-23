@@ -60,14 +60,14 @@ void mid_menu_control(int opera){
 
 void mid_menu_enter(int menu_id){
     switch(mid_menu_num){
-        case 2:
+        case 1:
             switch(menu_id){
                 case 2:
                     add_menu();
                     break;
             }
             break;
-        case 1:
+        case 2:
             main_menu();
             break;
     }
