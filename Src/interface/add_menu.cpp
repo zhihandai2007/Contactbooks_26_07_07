@@ -191,7 +191,7 @@ void add_save_person(){
     Person people;
     people.add_person(name,gender,id,phone,type,note,birthday);
     book.list_push(people);
-    mid_menu(1);
+    mid_menu(2);
 }
 
 

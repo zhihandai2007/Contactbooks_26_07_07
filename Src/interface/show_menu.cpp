@@ -43,7 +43,7 @@ void show_menu(){
                 show_menu_message();
                 break;
             case 13://Enter
-                person_menu(show_menu_num,2);
+                person_menu(show_menu_num,3);
                 break;
 
         }
