@@ -9,6 +9,8 @@ int person_menu_choices_num = 9;
 int list_lenth;
 extern int show_menu_posi;
 extern int show_menu_num;
+extern int search_show_menu_posi;
+extern int search_show_menu_num;
     extern string name;
     extern string gender;
     extern string id;
@@ -24,6 +26,7 @@ extern int show_menu_num;
 
 void person_menu(int who_num,int menu_id){
     clear();
+    person_menu = 1;
     list_lenth = book.list_lenth();
     name.clear();
     gender.clear();
@@ -59,7 +62,8 @@ void person_menu(int who_num,int menu_id){
                 person_menu_control(1);
                 break;
             case 13://Enter
-                person_menu_enter(person_menu_num,who_num);
+                person_menu_enter(person_menu_num,who_num,menu_id);
+
                 //show_menu();
                 break;
         }
@@ -181,7 +185,7 @@ void person_menu_input(std::string & str,int person_menu_num){
     }
 }
 
-void person_menu_enter(int person_menu_num,int who_num){
+void person_menu_enter(int person_menu_num,int who_num,int menu_id){
      switch (person_menu_num) {
         case 1:
             person_menu_input(name,1);
@@ -205,8 +209,15 @@ void person_menu_enter(int person_menu_num,int who_num){
             person_menu_input(birthday,7);
             break;
         case 9:
-            person_delete_person(who_num);
-            show_menu();
+            person_delete_person(who_num,menu_id);
+            switch(menu_id){
+                case 3:
+                    show_menu();
+                    break;
+                case 4:
+                    search_menu();
+                    break;
+            }
             break;
     }
 }
@@ -218,18 +229,33 @@ void person_save_person(int who_num){
     //mid_menu(1);
 }
 
-void person_delete_person(int who_num){
+void person_delete_person(int who_num,int menu_id){
     int front = who_num + 1,back = who_num;
     book.list.erase(book.list.begin() + who_num - 1);
     list_lenth -= 1;
-    if(show_menu_posi > list_lenth){
-        show_menu_posi -= 1;
-        if(show_menu_posi == 0){
-            show_menu_posi = 1;
-        }
-    }
-    if(show_menu_num > list_lenth){
-        show_menu_num = list_lenth;
+    switch(menu_id){
+        case 3:
+            if(show_menu_posi > list_lenth){
+            show_menu_posi -= 1;
+            if(show_menu_posi == 0){
+                show_menu_posi = 1;
+            }
+            }
+            if(show_menu_num > list_lenth){
+                show_menu_num = list_lenth;
+            }   
+            break;
+        case 4:
+            if(search_show_menu_posi > list_lenth){
+                search_show_menu_posi -= 1;
+            if(search_show_menu_posi == 0){
+                search_show_menu_posi = 1;
+            }
+            }
+            if(search_show_menu_num > list_lenth){
+                search_show_menu_num = list_lenth;
+            }   
+            break;
     }
     return ;
 }

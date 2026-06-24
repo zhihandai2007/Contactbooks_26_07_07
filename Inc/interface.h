@@ -41,10 +41,10 @@ void show_menu_message();
 void person_menu(int who_num,int menu_id);
 void person_menu_list(int who_num);
 void person_menu_control(int opera);
-void person_menu_enter(int person_menu_num,int who_num);
+void person_menu_enter(int person_menu_num,int who_num,int menu_id);
 void person_menu_input(std::string &str,int person_menu_num);
 void person_save_person(int who_num);
-void person_delete_person(int who_num);
+void person_delete_person(int who_num,int menu_id);
 
 //search_menu
 void search_menu();
