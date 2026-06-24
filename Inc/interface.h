@@ -51,10 +51,11 @@ void search_menu();
 void search_menu_list();
 void search_menu_find();
 
-void search_show_menu();
+void search_show_menu(int find_judge);
 void search_show_menu_control(int opera);
 void search_show_menu_list();
 void search_show_menu_message();
+std::string to_lower(const std::string& s);
 
 //end_menu
 void thank_you_fancy();

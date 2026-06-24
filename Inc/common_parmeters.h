@@ -21,5 +21,7 @@ extern int search_menu_num;
 extern int search_menu_preposi;
 extern int search_menu_up;
 extern int search_menu_posi;
+extern int search_show_menu_posi;
+extern int search_show_menu_num;
 extern std::string key_word;
 // extern std::queue<Person> findings;
