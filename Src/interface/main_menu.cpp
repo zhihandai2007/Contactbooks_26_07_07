@@ -78,7 +78,7 @@ void main_menu_enter(){
             add_menu();
             break;
         case 4:
-            cout << "wait for coding!444\n";
+            more_menu();
             break;
     }
 }
