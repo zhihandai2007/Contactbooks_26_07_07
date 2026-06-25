@@ -28,3 +28,10 @@ extern std::string key_word;
 extern int more_menu_num;
 extern int more_menu_choices;
 // extern std::queue<Person> findings;
+//bir_tip
+extern int bir_tip_menu_num;
+extern int bir_tip_menu_preposi;
+extern int bir_tip_menu_up;
+extern int bir_tip_menu_posi;
+extern int bir_tip_show_menu_posi;
+extern int bir_tip_show_menu_num;

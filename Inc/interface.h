@@ -66,3 +66,15 @@ void more_menu_list();
 void more_menu_control(int opera);
 void more_menu_enter();
 
+//bir_tip_menu
+void bir_tip_menu();
+void bir_tip_menu_list();
+void bir_tip_menu_find();
+
+void bir_tip_show_menu(int find_judge);
+void bir_tip_show_menu_control(int opera);
+void bir_tip_show_menu_list();
+void bir_tip_show_menu_message();
+std::string to_lower(const std::string& s);
+
+
