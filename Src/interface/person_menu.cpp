@@ -5,7 +5,7 @@
 extern Contactlist book;
 
 int person_menu_num = 1;
-int person_menu_choices_num = 9;
+int person_menu_choices_num = 10;
 int list_lenth;
 extern int show_menu_posi;
 extern int show_menu_num;
@@ -82,6 +82,7 @@ void person_menu_list(int who_num){
 ▢ 分类：
 ▢ 生日：
 ========
+▢ 保存！
 ▢ 删除!
 
 )";
@@ -111,7 +112,7 @@ void person_menu_control(int opera){
     if(person_menu_num == 8){
         person_menu_num += opera;
     }
-    if(person_menu_num == 10){
+    if(person_menu_num == 11){
         person_menu_num = 1;
     }
     if(person_menu_num == 0){
@@ -209,6 +210,16 @@ void person_menu_enter(int person_menu_num,int who_num,int menu_id){
             person_menu_input(birthday,7);
             break;
         case 9:
+            person_save_person(who_num);
+            switch(menu_id){
+                case 3:
+                    show_menu();
+                    break;
+                case 4:
+                    search_menu();
+                    break;
+            }
+        case 10:
             person_delete_person(who_num,menu_id);
             switch(menu_id){
                 case 3:
