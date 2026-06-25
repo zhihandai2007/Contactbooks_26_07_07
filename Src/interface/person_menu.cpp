@@ -38,6 +38,14 @@ void person_menu(int who_num,int menu_id){
     day.clear();
     note.clear();
     birthday.clear();
+    name = book.get_name(who_num);
+    //name = book.get_name(who_num);
+    gender = book.get_gender(who_num);
+    id = book.get_id(who_num);
+    phone = book.get_phone(who_num);
+    type = book.get_type(who_num);
+    note = book.get_note(who_num);
+    birthday = book.get_birthday(who_num);
     person_menu_list(who_num);
     gotoxy(0,1+person_menu_num);
     cout << "◼";
@@ -234,10 +242,14 @@ void person_menu_enter(int person_menu_num,int who_num,int menu_id){
 }
 
 void person_save_person(int who_num){
-    //Person people;
-    book.list[who_num].add_person(name,gender,id,phone,type,note,birthday);
-    //book.list_push(people);
-    //mid_menu(1);
+    book.list[who_num-1].add_person(name,gender,id,phone,type,note,birthday);
+    book.list[who_num-1].name = name;
+    book.list[who_num-1].gender = gender;
+    book.list[who_num-1].id = id;
+    book.list[who_num-1].phone = phone;
+    book.list[who_num-1].note = note;
+    book.list[who_num-1].type = type;
+    book.list[who_num-1].birthday = birthday;
 }
 
 void person_delete_person(int who_num,int menu_id){
