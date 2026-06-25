@@ -75,6 +75,8 @@ void bir_tip_show_menu(int find_judge);
 void bir_tip_show_menu_control(int opera);
 void bir_tip_show_menu_list();
 void bir_tip_show_menu_message();
-std::string to_lower(const std::string& s);
+bool is_leap_year(int year);
+int days_in_month(int year, int month);
+int day_of_year(int year, int month, int day);
 
 

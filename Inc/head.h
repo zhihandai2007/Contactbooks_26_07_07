@@ -8,6 +8,8 @@
 #include <chrono>
 #include <queue>
 #include <fstream>
+#include <chrono>
+#include <ctime>
 
 #ifdef _WIN32
     #include <conio.h>
