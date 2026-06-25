@@ -30,3 +30,27 @@ void show_person();
 void delete_person();
 
 void get_person();
+
+//存一个人
+std::ostream& operator<<(std::ostream& os, const Person& p) {
+    os << p.name << '\n'
+        << p.phone << '\n'
+        << p.note << '\n'
+        << p.gender << '\n'
+        << p.id << '\n'
+        << p.type << '\n'
+        << p.birthday << '\n';
+    return os;
+}
+
+//读一个人
+std::istream& operator>>(std::istream& is, Person& p) {
+    std::getline(is, p.name);
+    std::getline(is, p.phone);
+    std::getline(is, p.note);
+    std::getline(is, p.gender);
+    std::getline(is, p.id);
+    std::getline(is, p.type);
+    std::getline(is, p.birthday);
+    return is;
+}

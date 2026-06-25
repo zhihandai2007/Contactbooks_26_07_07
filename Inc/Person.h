@@ -37,4 +37,8 @@ class Person{
         void delete_person();
 
         void get_person();
+
+        friend std::ostream& operator<<(std::ostream& os, const Person& p);
+
+        friend std::istream& operator>>(std::istream& is, Person& p);
 };

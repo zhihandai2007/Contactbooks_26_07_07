@@ -37,9 +37,14 @@ class Contactlist{
         void search_person();
 
         void birthday_tip();
+
+        void load_from_file();
+
+        void save_to_file(int list_lenth);
 };
 
 extern Contactlist book;
+extern Contactlist temp;
 
 bool less_by_name(const Person &a, const Person &b);
 bool is_ascii(const string &s);

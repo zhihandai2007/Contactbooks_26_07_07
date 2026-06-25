@@ -26,7 +26,7 @@ extern int search_show_menu_num;
 
 void person_menu(int who_num,int menu_id){
     clear();
-    person_menu = 1;
+    person_menu_num = 1;
     list_lenth = book.list_lenth();
     name.clear();
     gender.clear();

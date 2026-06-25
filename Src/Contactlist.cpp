@@ -72,3 +72,26 @@ string Contactlist::get_birthday(int i){
 void search_person();
 
 void birthday_tip();
+
+void Contactlist::save_to_file(int list_lenth) {
+    std::ofstream fout("contacts.dat");   //打开文件
+
+    for (int i = 0; i < list_lenth; i++) {
+        fout << list[i];                  //写一个人
+    }
+
+    fout.close();                         //关文件
+}
+
+void Contactlist::load_from_file() {
+    std::ifstream fin("contacts.dat");
+
+    if (!fin) return;   // 没文件就算了
+
+    list.clear();       //清空旧数据
+
+    Person p;
+    while (fin >> p) {
+        list.push_back(p);   //你的 list 就是 vector
+    }
+}
