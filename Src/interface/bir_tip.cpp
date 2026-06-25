@@ -16,7 +16,7 @@ int bir_tip_show_menu_posi = 1;
 int bir_tip_show_menu_num = 1;
 string day_tip;
 int day_tip_num;
-int days = {31,28,31,30,31,30,31,31,30,31,30,31};
+int days[] = {31,28,31,30,31,30,31,31,30,31,30,31};
 
 string key_year;
 string key_month;
@@ -77,7 +77,7 @@ void bir_tip_menu_find(){
     clear();
     day_tip.clear();
     gotoxy(0,3);
-    cout << "您想提醒几天内的人:"
+    cout << "您想提醒几天内的人:";
     int judge = 1;
     while(judge){
         int key_day = my_getch();
@@ -130,7 +130,7 @@ void bir_tip_menu_find(){
     return ;
 }
 
-void bir_tip_show_menu(ikey_wordnt find_judge){
+void bir_tip_show_menu(int find_judge){
     clear();
     //temp.my_sort_byname();
     list_lenth = temp.list_lenth();
