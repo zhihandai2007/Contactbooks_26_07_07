@@ -59,3 +59,10 @@ std::string to_lower(const std::string& s);
 
 //end_menu
 void thank_you_fancy();
+
+//more_menu
+void move_menu();
+void move_menu_list();
+void move_menu_control(int opera);
+void move_menu_enter();
+
