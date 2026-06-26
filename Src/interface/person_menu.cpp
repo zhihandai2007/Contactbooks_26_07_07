@@ -174,13 +174,13 @@ void person_menu_input(std::string & str,int person_menu_num){
         else if(key == 8){//退格
             if(!str.empty()){
                 str.pop_back();
-                gotoxy(8,2+add_menu_num);
+                gotoxy(8,1+person_menu_num);
                 cout << "                                                 ";
-                gotoxy(8,2+add_menu_num);
+                gotoxy(8,1+person_menu_num);
                 cout << str;
             }
             if(str.empty()){
-                gotoxy(8,2+add_menu_num);
+                gotoxy(8,1+person_menu_num);
                 cout << "   ";
             }
         }
@@ -218,11 +218,12 @@ void person_menu_enter(int person_menu_num,int who_num,int menu_id){
             person_menu_input(birthday,7);
             break;
         case 9:
-        Person p;
-        p.add_person(name, gender, id, phone, type, note, birthday);
-        if (person_validate_person(p) != 0) {
-            return;  
-       }
+        {
+            Person p;
+            p.add_person(name, gender, id, phone, type, note, birthday);
+            if (person_validate_person(p) != 0) {
+                return;  
+            }
             person_save_person(who_num);
             switch(menu_id){
                 case 3:
@@ -232,6 +233,7 @@ void person_menu_enter(int person_menu_num,int who_num,int menu_id){
                     search_menu();
                     break;
             }
+        }
         case 10:
             person_delete_person(who_num,menu_id);
             switch(menu_id){
@@ -293,10 +295,10 @@ int person_validate_person(Person person){
     if(tel.length() == 11){
         if(tel[0] != '1' || (tel[1] < '3' || tel[1] > '9') 
             || num_count(tel) != 11){
-            gotoxy(14,0);
-            phone.clear();
+            gotoxy(0,1);
+            //phone.clear();
             cout << "请输入正确的手机号！";
-            gotoxy(0,11);
+            gotoxy(0,10);
             cout << "▢";
             person_menu_num = 2;
             person_menu_input(phone,2);
@@ -305,10 +307,10 @@ int person_validate_person(Person person){
         
     }
     else{
-        gotoxy(14,0);
-        phone.clear();
+        gotoxy(0,1);
+        //phone.clear();
         cout << "请输入正确的手机号！";
-        gotoxy(0,11);
+        gotoxy(0,10);
         cout << "▢";
         person_menu_num = 2;
         person_menu_input(phone,2);
@@ -317,24 +319,24 @@ int person_validate_person(Person person){
     string gen = person.gender;
     if(gen != "male" && gen != "female" && gen != "man" && gen != "woman" 
         && gen != "男" && gen != "女"){
-            gotoxy(14,0);
-            gender.clear();
+            gotoxy(0,1);
+            //gender.clear();
             cout << "请输入正确的性别！";
-            gotoxy(0,11);
+            gotoxy(0,10);
             cout << "▢";
             person_menu_num = 4;
             person_menu_input(gender,4);
             return 2;
         }
     string bir = person.birthday;
-    if(bir.length() != 10 || bir[4] != '-' || bir[6] != '-' 
+    if(bir.length() != 10 || bir[4] != '-' || bir[7] != '-' 
         || num_count(bir) != 8){
-        gotoxy(14,0);
-        birthday.clear();
+        gotoxy(0,1);
+        //birthday.clear();
         cout << "请按XXXX-XX-XX格式输入生日！";
-        gotoxy(0,11);
+        gotoxy(0,10);
         cout << "▢";
-        preson_menu_num = 7;
+        person_menu_num = 7;
         person_menu_input(birthday,7);
         return 3;
     }

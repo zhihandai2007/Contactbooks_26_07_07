@@ -195,7 +195,7 @@ void add_menu_move(){
 void add_save_person(){
     Person people;
     people.add_person(name,gender,id,phone,type,note,birthday);
-    if(validate_person(people) != 0){
+    if(add_validate_person(people) != 0){
         return ;
     }
     book.list_push(people);
@@ -241,7 +241,7 @@ int add_validate_person(Person person){
             return 2;
         }
     string bir = person.birthday;
-    if(bir.length() != 10 || bir[4] != '-' || bir[6] != '-' 
+    if(bir.length() != 10 || bir[4] != '-' || bir[7] != '-' 
         || num_count(bir) != 8){
         gotoxy(14,0);
         birthday.clear();
