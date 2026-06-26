@@ -7,6 +7,8 @@
 void gotoxy(int x,int y);
 int my_getch();
 void clear();
+void cursor_hide();
+void cursor_show();
 
 //main_menu
 void main_menu();

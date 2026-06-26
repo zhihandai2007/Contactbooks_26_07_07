@@ -45,3 +45,27 @@ void show_cursor() {
 void clear() {
     cout << "\033[2J\033[1;1H";
 }
+
+void cursor_hide() {
+#ifdef _WIN32
+    HANDLE h = GetStdHandle(STD_OUTPUT_HANDLE);
+    CONSOLE_CURSOR_INFO info;
+    GetConsoleCursorInfo(h, &info);
+    info.bVisible = FALSE;
+    SetConsoleCursorInfo(h, &info);
+#else
+    write(STDOUT_FILENO, "\033[?25l", 6);
+#endif
+}
+
+void cursor_show() {
+#ifdef _WIN32
+    HANDLE h = GetStdHandle(STD_OUTPUT_HANDLE);
+    CONSOLE_CURSOR_INFO info;
+    GetConsoleCursorInfo(h, &info);
+    info.bVisible = TRUE;
+    SetConsoleCursorInfo(h, &info);
+#else
+    write(STDOUT_FILENO, "\033[?25h", 6);
+#endif
+}
