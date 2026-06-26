@@ -1,6 +1,7 @@
 #pragma once
 #include "common_parmeters.h"
 #include <string>
+//#include "Person.h"
 
 //common_control
 void gotoxy(int x,int y);

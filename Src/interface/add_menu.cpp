@@ -58,7 +58,6 @@ void add_menu(){
     }
 }
 
-
 void add_menu_control(int opera){
     add_menu_prenum = add_menu_num;
     add_menu_num += opera;
@@ -196,8 +195,62 @@ void add_menu_move(){
 void add_save_person(){
     Person people;
     people.add_person(name,gender,id,phone,type,note,birthday);
+    if(validate_person(people) != 0){
+        return ;
+    }
     book.list_push(people);
     mid_menu(2);
+}
+
+int validate_person(Person person){
+    string tel = person.phone;
+    if(tel.length() == 11){
+        if(tel[0] != '1' || (tel[1] < '3' || tel[1] > '9')){
+            gotoxy(14,0);
+            phone.clear();
+            cout << "请输入正确的手机号！";
+            gotoxy(0,12);
+            cout << "▢";
+            add_menu_num = 4;
+            add_menu_input(phone,2);
+            return 1;
+        }
+        
+    }
+    else{
+        gotoxy(14,0);
+        phone.clear();
+        cout << "请输入正确的手机号！";
+        gotoxy(0,12);
+        cout << "▢";
+        add_menu_num = 4;
+        add_menu_input(phone,2);
+        return 1;
+    }
+    string gen = person.gender;
+    if(gen != "male" && gen != "female" && gen != "man" && gen != "woman" 
+        && gen != "男" && gen != "女"){
+            gotoxy(14,0);
+            gender.clear();
+            cout << "请输入正确的性别！";
+            gotoxy(0,12);
+            cout << "▢";
+            add_menu_num = 6;
+            add_menu_input(gender,4);
+            return 2;
+        }
+    string bir = person.birthday;
+    if(bir.length() != 10 && bir[4] != '-' && bir[6] != '-'){
+        gotoxy(14,0);
+        birthday.clear();
+        cout << "请按XXXX-XX-XX格式输入生日！";
+        gotoxy(0,12);
+        cout << "▢";
+        add_menu_num = 9;
+        add_menu_input(birthday,7);
+        return 3;
+    }
+    return 0;
 }
 
 

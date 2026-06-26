@@ -2,6 +2,7 @@
 #include "head.h"
 #include "interface.h"
 
+
 class Person{
     public:
         string name;
@@ -42,3 +43,6 @@ class Person{
 
         friend std::istream& operator>>(std::istream& is, Person& p);
 };
+
+
+int validate_person(Person person);
