@@ -209,9 +209,9 @@ int validate_person(Person person){
             gotoxy(14,0);
             phone.clear();
             cout << "请输入正确的手机号！";
-            gotoxy(0,12);
+            gotoxy(0,11);
             cout << "▢";
-            add_menu_num = 4;
+            add_menu_num = 2;
             add_menu_input(phone,2);
             return 1;
         }
@@ -221,9 +221,9 @@ int validate_person(Person person){
         gotoxy(14,0);
         phone.clear();
         cout << "请输入正确的手机号！";
-        gotoxy(0,12);
+        gotoxy(0,11);
         cout << "▢";
-        add_menu_num = 4;
+        add_menu_num = 2;
         add_menu_input(phone,2);
         return 1;
     }
@@ -233,9 +233,9 @@ int validate_person(Person person){
             gotoxy(14,0);
             gender.clear();
             cout << "请输入正确的性别！";
-            gotoxy(0,12);
+            gotoxy(0,11);
             cout << "▢";
-            add_menu_num = 6;
+            add_menu_num = 4;
             add_menu_input(gender,4);
             return 2;
         }
@@ -244,9 +244,9 @@ int validate_person(Person person){
         gotoxy(14,0);
         birthday.clear();
         cout << "请按XXXX-XX-XX格式输入生日！";
-        gotoxy(0,12);
+        gotoxy(0,11);
         cout << "▢";
-        add_menu_num = 9;
+        add_menu_num = 7;
         add_menu_input(birthday,7);
         return 3;
     }
