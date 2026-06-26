@@ -202,10 +202,11 @@ void add_save_person(){
     mid_menu(2);
 }
 
-int validate_person(Person person){
+int add_validate_person(Person person){
     string tel = person.phone;
     if(tel.length() == 11){
-        if(tel[0] != '1' || (tel[1] < '3' || tel[1] > '9')){
+        if(tel[0] != '1' || (tel[1] < '3' || tel[1] > '9') 
+            || num_count(tel) != 11){
             gotoxy(14,0);
             phone.clear();
             cout << "请输入正确的手机号！";
@@ -240,7 +241,8 @@ int validate_person(Person person){
             return 2;
         }
     string bir = person.birthday;
-    if(bir.length() != 10 && bir[4] != '-' && bir[6] != '-'){
+    if(bir.length() != 10 || bir[4] != '-' || bir[6] != '-' 
+        || num_count(bir) != 8){
         gotoxy(14,0);
         birthday.clear();
         cout << "请按XXXX-XX-XX格式输入生日！";
@@ -251,6 +253,16 @@ int validate_person(Person person){
         return 3;
     }
     return 0;
+}
+
+int num_count(string str){
+    int cnt = 0;
+    for(int i = 0;i < str.length();i ++){
+        if(str[i] >= '0' && str[i] <= '9'){
+            cnt += 1;
+        }
+    }
+    return cnt;
 }
 
 

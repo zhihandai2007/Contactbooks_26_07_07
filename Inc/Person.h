@@ -45,4 +45,6 @@ class Person{
 };
 
 
-int validate_person(Person person);
+int add_validate_person(Person person);
+int num_count(string str);
+int person_validate_person(Person person);

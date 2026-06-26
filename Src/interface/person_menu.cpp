@@ -69,7 +69,7 @@ void person_menu(int who_num,int menu_id){
             case 80://down
                 person_menu_control(1);
                 break;
-            case 13://Enter
+            case 13://Enter 
                 person_menu_enter(person_menu_num,who_num,menu_id);
 
                 //show_menu();
@@ -218,6 +218,11 @@ void person_menu_enter(int person_menu_num,int who_num,int menu_id){
             person_menu_input(birthday,7);
             break;
         case 9:
+        Person p;
+        p.add_person(name, gender, id, phone, type, note, birthday);
+        if (person_validate_person(p) != 0) {
+            return;  
+       }
             person_save_person(who_num);
             switch(menu_id){
                 case 3:
@@ -283,4 +288,55 @@ void person_delete_person(int who_num,int menu_id){
     return ;
 }
 
-
+int person_validate_person(Person person){
+    string tel = person.phone;
+    if(tel.length() == 11){
+        if(tel[0] != '1' || (tel[1] < '3' || tel[1] > '9') 
+            || num_count(tel) != 11){
+            gotoxy(14,0);
+            phone.clear();
+            cout << "请输入正确的手机号！";
+            gotoxy(0,11);
+            cout << "▢";
+            person_menu_num = 2;
+            person_menu_input(phone,2);
+            return 1;
+        }
+        
+    }
+    else{
+        gotoxy(14,0);
+        phone.clear();
+        cout << "请输入正确的手机号！";
+        gotoxy(0,11);
+        cout << "▢";
+        person_menu_num = 2;
+        person_menu_input(phone,2);
+        return 1;
+    }
+    string gen = person.gender;
+    if(gen != "male" && gen != "female" && gen != "man" && gen != "woman" 
+        && gen != "男" && gen != "女"){
+            gotoxy(14,0);
+            gender.clear();
+            cout << "请输入正确的性别！";
+            gotoxy(0,11);
+            cout << "▢";
+            person_menu_num = 4;
+            person_menu_input(gender,4);
+            return 2;
+        }
+    string bir = person.birthday;
+    if(bir.length() != 10 || bir[4] != '-' || bir[6] != '-' 
+        || num_count(bir) != 8){
+        gotoxy(14,0);
+        birthday.clear();
+        cout << "请按XXXX-XX-XX格式输入生日！";
+        gotoxy(0,11);
+        cout << "▢";
+        preson_menu_num = 7;
+        person_menu_input(birthday,7);
+        return 3;
+    }
+    return 0;
+}
