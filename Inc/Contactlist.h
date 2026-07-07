@@ -48,3 +48,4 @@ extern Contactlist temp;
 
 bool less_by_name(const Person &a, const Person &b);
 bool is_ascii(const string &s);
+int check_day(string bir);

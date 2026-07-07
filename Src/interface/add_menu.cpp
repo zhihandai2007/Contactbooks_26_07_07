@@ -242,10 +242,10 @@ int add_validate_person(Person person){
         }
     string bir = person.birthday;
     if(bir.length() != 10 || bir[4] != '-' || bir[7] != '-' 
-        || num_count(bir) != 8){
+        || num_count(bir) != 8 || check_day(bir) == 0){
         gotoxy(14,0);
         birthday.clear();
-        cout << "请按XXXX-XX-XX格式输入生日！";
+        cout << "请按XXXX-XX-XX格式输入合规的生日！";
         gotoxy(0,11);
         cout << "▢";
         add_menu_num = 7;
@@ -265,4 +265,36 @@ int num_count(string str){
     return cnt;
 }
 
+int check_day(string bir){
+    int year = 0,month = 0,day = 0;
+    //int now_y = 0,now_m = 0,now_d = 0;
+    for(int i = 0;i < 4;i ++){
+        year *= 10;
+        year += bir[i] - '0';
+    }
+    for(int i = 5;i < 7;i ++){
+        month *= 10;
+        month += bir[i] - '0';
+    }
+    for(int i = 8;i < 10;i ++){
+        day *= 10;
+        day += bir[i] - '0';
+    }
+    std::time_t t = std::time(nullptr);
+    std::tm * now = std::localtime(&t);
+    if(year > now->tm_year){
+        return 0;
+    }
+    if(year == now->tm_year){
+        if(month > now->tm_mon){
+            return 0;
+        }
+        if(month == now->tm_mon){
+            if(day > now->tm_mday){
+                return 0;
+            }
+        }
+    }
+    return 1;
+}
 

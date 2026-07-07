@@ -330,10 +330,10 @@ int person_validate_person(Person person){
         }
     string bir = person.birthday;
     if(bir.length() != 10 || bir[4] != '-' || bir[7] != '-' 
-        || num_count(bir) != 8){
+        || num_count(bir) != 8 || check_day(bir) == 0){
         gotoxy(0,1);
         //birthday.clear();
-        cout << "请按XXXX-XX-XX格式输入生日！";
+        cout << "请按XXXX-XX-XX格式输入正确的生日！";
         gotoxy(0,10);
         cout << "▢";
         person_menu_num = 7;
